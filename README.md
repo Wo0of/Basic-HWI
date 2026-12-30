@@ -1,5 +1,7 @@
 # Basic HWI
 
+![Basic HWI widget](Capture.PNG)
+
 A lightweight, always-on-top hardware monitor widget for Windows. Shows CPU, GPU and RAM stats in a small overlay you can position anywhere on screen.
 
 ## Features
